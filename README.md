@@ -14,7 +14,7 @@ A professional, cross-platform system and hardware monitoring desktop applicatio
 ## 🚀 Download & Install
 
 You can download the compiled Windows executable (.exe) from the Releases section:
-[**Download YourDevice Setup.exe**](এখানে তোমার গিটহাব রিলিজের লিংক দেবে)
+[**Download YourDevice Setup.exe**](https://github.com/jahidul2004/yourdevice/releases/tag/v1.0.0)
 
 ## 🛠️ Built With
 
